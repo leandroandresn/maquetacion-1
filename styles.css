@@ -1,0 +1,11 @@
+@import url(index.css);
+
+/* Esto sirve para importar archivos, la linea de codigo permite que se importe la info de index.css en es te caso. 
+Styles resulta como una especie de styles centralizado. 
+
+El body de cada HTML debe tener una clase 
+
+El header generalmente es uno solo*/
+
+@import url(fonts.css);
+
